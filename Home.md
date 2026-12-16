@@ -1,28 +1,54 @@
-# Student Information System - Project Wiki
+# Student Information System
 
-This wiki contains the development process, weekly progress reports and technical notes for my System Programming term project.
+Welcome to the project Wiki.
+
+This project was developed for the System Programming
+course at Fenerbahce University.
+
+## Project Information
+
+- Student: Ceren Duvarci
+- Student ID: 230304014
+- Department: Computer Engineering
+- Project Type: Individual Project
 
 ## Project Overview
 
-The aim of this project is to develop a command-line Student Information System using C++, PostgreSQL, Docker and Bash scripting.
+The Student Information System is a C++ application
+that manages student records using PostgreSQL.
 
-## Project Schedule
+The application and database run in separate Docker
+containers. Bash scripts manage the containers,
+network and persistent database volume.
 
-| Week | Main Tasks | Deadline |
-|---|---|---|
-| Week 1 | Project setup and planning | December 2, 2026 |
-| Week 2 | Docker containers and Bash orchestration | December 9, 2026 |
-| Week 3 | C++ application, testing and submission | December 18, 2026 |
+## Main Features
 
-## Project Tools
+- Student CRUD operations
+- Input validation
+- Database transactions
+- Exception handling
+- Persistent error logging
+- Docker orchestration
+- Automated testing
+- Continuous integration
 
-- Ubuntu
-- C++
-- PostgreSQL and libpqxx
-- Docker
-- Bash scripting
-- Git and GitHub
+## Technical Documentation
 
-## Current Status
+- [System Architecture](System-Architecture)
+- [Database Design](Database-Design)
+- [Installation Guide](Installation-Guide)
+- [User Manual](User-Manual)
+- [Docker and Bash Scripts](Docker-and-Bash-Scripts)
+- [Testing and Continuous Integration](Testing-and-Continuous-Integration)
 
-The initial project setup is completed. The next stage will focus on Docker containers and Bash orchestration.
+## Weekly Progress
+
+- Week 1: Environment and repository setup
+- Week 2: Docker and PostgreSQL integration
+- Week 3: Application development, testing and documentation
+
+## Project Links
+
+- [GitHub Repository](https://github.com/Cerendfbu/student-information-system)
+- [Docker Hub](https://hub.docker.com/r/cerendfbu/sis-project-app)
+- [GitHub Actions](https://github.com/Cerendfbu/student-information-system/actions)
