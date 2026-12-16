@@ -43,9 +43,9 @@ network and persistent database volume.
 
 ## Weekly Progress
 
-- Week 1: Environment and repository setup
-- Week 2: Docker and PostgreSQL integration
-- Week 3: Application development, testing and documentation
+- [[Week 1 - Progress Report]]
+- [[Week 2 Progress Report]]
+- [[Week 3 Progress Report]]
 
 ## Project Links
 
