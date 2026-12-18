@@ -129,3 +129,15 @@ using C++, PostgreSQL and Docker.
 
 The remaining work focuses on final verification,
 release preparation and project submission.
+
+## Final Release Update - December 18, 2026
+
+- Completed the final application tests.
+- Added direct command-line support and improved logging.
+- Verified the existing interactive menu.
+- Published Docker Hub v1.0 and latest images.
+- Merged develop into main through pull request #27.
+- Published GitHub Release v1.0.
+- Prepared the live demo guide and final submission ZIP file.
+
+The final project version is ready for submission.
